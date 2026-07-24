@@ -1,3 +1,15 @@
+import imgTathria from "../assets/Tathria_LMS.jpeg";
+import imgPoets from "../assets/Image 2026-02-15 at 3.46.44 PM.jpeg";
+import imgSwiggy from "../assets/Swiggy-Screenshot.png";
+import imgCrime from "../assets/crs.jpg";
+import imgGrocery from "../assets/GroceryBud.png";
+import imgLanding from "../assets/HealthyRest.png";
+import imgFoodStore from "../assets/fs_sc.jpg";
+import imgZeamcart from "../assets/zc_store.jpg";
+import imgStudent from "../assets/to-do-list.jpg";
+import imgTailor from "../assets/online_tailor.jpg";
+import imgErp from "../assets/erp_core.jpg";
+
 export const portfolioData = {
   personal: {
     name: "Suhail Ahmad",
@@ -64,6 +76,7 @@ export const portfolioData = {
       description:
         "An Admin Panel for a Learning Management System(LMS), utilized ReactJS, TypeScript, and Chakra UI for building interactive and responsive components.",
       technologies: ["ReactJS", "TypeScript", "Chakra UI"],
+      image: imgTathria,
       link: "#",
       githubLink: "#",
     },
@@ -73,6 +86,7 @@ export const portfolioData = {
       description:
         "A scalable Enterprise Resource Planning (ERP) system built to streamline complex business operations. Engineered with a component-driven React architecture and strict type safety, the frontend seamlessly integrates with a robust .NET backend to process live REST API data and manage dynamic inventory modules.",
       technologies: ["ReactJS", "TypeScript", "Mantine UI", "REST APIs"],
+      image: imgErp,
       link: "#",
       githubLink: "https://github.com/wurkloophq/erp-core",
     },
@@ -82,6 +96,7 @@ export const portfolioData = {
       description:
         "A Swiggy-inspired food delivery app built with ReactJS & Tailwind CSS, featuring component-based architecture and API integration. It showcases real-world menu data with a user-friendly interface.",
       technologies: ["ReactJS", "JavaScript", "Tailwind CSS"],
+      image: imgSwiggy,
       link: "#",
       githubLink: "https://github.com/Dev-SheikhSuhail/swiggy-clone",
     },
@@ -91,6 +106,7 @@ export const portfolioData = {
       description:
         "A custom tailoring website that makes ordering personalized Kashmiri Pherans and suits easy. Designed for a smooth user experience, it combines a traditional online store with a custom measurement submission system, complete with technical guides and illustrations so customers can confidently get the perfect fit from home.",
       technologies: ["WordPress", "Elementor", "Custom CSS & PHP"],
+      image: imgTailor,
       link: "https://onlinetailorkmr.com/",
       githubLink: "#",
     },
@@ -100,6 +116,7 @@ export const portfolioData = {
       description:
         "A platform featuring poetry books by various authors, using ReactJS, TypeScript, Chakra UI, and NextJS.",
       technologies: ["ReactJS", "TypeScript", "NextJS"],
+      image: imgPoets,
       link: "#",
       githubLink: "#",
     },
@@ -109,6 +126,7 @@ export const portfolioData = {
       description:
         "A mobile-first eCommerce website engineered to deliver a seamless, native-app-like shopping experience. Designed with a focus on mobile usability, featuring an intuitive bottom navigation interface and Progressive Web App (PWA) capabilities for direct home screen installation and offline accessibility.",
       technologies: ["WordPress", "Elementor", "WooCommerce"],
+      image: imgZeamcart,
       link: "https://lightcoral-snake-876998.hostingersite.com/?LSCWP_CTRL=before_optm&nocache=1767321298458",
       githubLink: "#",
     },
@@ -118,6 +136,7 @@ export const portfolioData = {
       description:
         "A responsive, interactive task management tool with filtering and local storage persistence.",
       technologies: ["HTML", "CSS", "JavaScript"],
+      image: imgStudent,
       link: "#",
       githubLink: "#",
     },
@@ -127,6 +146,7 @@ export const portfolioData = {
       description:
         "A comprehensive web-based application developed to address the inefficiencies in traditional crime reporting methods by harnessing the power of modern technologies. It has been developed to override the problems prevailing in the practicing manual system. The main aim for this project is to provide all crime management solutions which are easily accessible by everyone.",
       technologies: ["HTML", "PHP", "JavaScript", "Bootstrap"],
+      image: imgCrime,
       link: "#",
       githubLink: "https://github.com/Dev-SheikhSuhail/CrimeReportingSystem",
     },
@@ -135,6 +155,7 @@ export const portfolioData = {
       company: "iDigitify",
       description: "A tool to keep record of our daily grocery items",
       technologies: ["HTML", "CSS", "JavaScript"],
+      image: imgGrocery,
       link: "#",
       githubLink: "https://github.com/Dev-SheikhSuhail/grocery-list",
     },
@@ -144,6 +165,7 @@ export const portfolioData = {
       description:
         "A modern, fully responsive single-page restaurant and food delivery website. This project is a static front-end clone that showcases a clean interface, accessible design heavily optimized for both mobile and desktop screens. ",
       technologies: ["HTML", "CSS"],
+      image: imgFoodStore,
       link: "https://idigitify-fstore.netlify.app/",
       githubLink: "",
     },
@@ -153,6 +175,7 @@ export const portfolioData = {
       description:
         "A responsive static website for a fictional healthy restaurant, built using HTML and CSS during an internship. It includes sections like hero banner, services, menu, and newsletter, showcasing clean design, layout, and responsiveness without JavaScript.",
       technologies: ["HTML", "CSS"],
+      image: imgLanding,
       link: "https://hl-restaurant.netlify.app/",
       githubLink: "https://github.com/Dev-SheikhSuhail/healthy-restaurant",
     },

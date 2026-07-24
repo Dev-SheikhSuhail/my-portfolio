@@ -1,13 +1,13 @@
-import React from 'react';
+import React, { Suspense, lazy } from 'react';
 import { ThemeProvider } from './context/ThemeContext';
 import ParticleBackground from './components/ParticleBackground';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
-import About from './components/About';
-import Experience from './components/Experience';
-import Projects from './components/Projects';
-import Services from './components/Services';
-import Contact from './components/Contact';
+const About = lazy(() => import('./components/About'));
+const Experience = lazy(() => import('./components/Experience'));
+const Projects = lazy(() => import('./components/Projects'));
+const Services = lazy(() => import('./components/Services'));
+const Contact = lazy(() => import('./components/Contact'));
 
 function App() {
     return (
@@ -16,11 +16,13 @@ function App() {
                 <Navbar />
                 <main>
                     <Hero />
-                    <About />
-                    <Experience />
-                    <Projects />
-                    <Services />
-                    <Contact />
+                    <Suspense fallback={<div className="min-h-screen flex items-center justify-center text-accent-teal">Loading...</div>}>
+                        <About />
+                        <Experience />
+                        <Projects />
+                        <Services />
+                        <Contact />
+                    </Suspense>
                 </main>
             </div>
         </ThemeProvider>

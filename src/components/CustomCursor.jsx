@@ -1,8 +1,10 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useRef } from 'react';
 
 const CustomCursor = () => {
-    const [position, setPosition] = useState({ x: 0, y: 0 });
-    const [followerPosition, setFollowerPosition] = useState({ x: 0, y: 0 });
+    const cursorRef = useRef(null);
+    const followerRef = useRef(null);
+    const positionRef = useRef({ x: 0, y: 0 });
+    const followerPositionRef = useRef({ x: 0, y: 0 });
     const [isVisible, setIsVisible] = useState(false);
 
     useEffect(() => {
@@ -13,43 +15,41 @@ const CustomCursor = () => {
         setIsVisible(true);
 
         const updateCursor = (e) => {
-            setPosition({ x: e.clientX, y: e.clientY });
+            positionRef.current = { x: e.clientX, y: e.clientY };
+            if (cursorRef.current) {
+                cursorRef.current.style.left = `${e.clientX}px`;
+                cursorRef.current.style.top = `${e.clientY}px`;
+            }
         };
 
-        const updateFollower = () => {
-            setFollowerPosition(prev => ({
-                x: prev.x + (position.x - prev.x) * 0.1,
-                y: prev.y + (position.y - prev.y) * 0.1
-            }));
+        let animationFrameId;
+
+        const render = () => {
+            followerPositionRef.current.x += (positionRef.current.x - followerPositionRef.current.x) * 0.1;
+            followerPositionRef.current.y += (positionRef.current.y - followerPositionRef.current.y) * 0.1;
+            
+            if (followerRef.current) {
+                followerRef.current.style.left = `${followerPositionRef.current.x}px`;
+                followerRef.current.style.top = `${followerPositionRef.current.y}px`;
+            }
+            animationFrameId = requestAnimationFrame(render);
         };
 
         window.addEventListener('mousemove', updateCursor);
-        const intervalId = setInterval(updateFollower, 16);
+        animationFrameId = requestAnimationFrame(render);
 
         return () => {
             window.removeEventListener('mousemove', updateCursor);
-            clearInterval(intervalId);
+            cancelAnimationFrame(animationFrameId);
         };
-    }, [position]);
+    }, []);
 
     if (!isVisible) return null;
 
     return (
         <>
-            <div
-                className="custom-cursor"
-                style={{
-                    left: `${position.x}px`,
-                    top: `${position.y}px`,
-                }}
-            />
-            <div
-                className="custom-cursor-follower"
-                style={{
-                    left: `${followerPosition.x}px`,
-                    top: `${followerPosition.y}px`,
-                }}
-            />
+            <div className="custom-cursor" ref={cursorRef} />
+            <div className="custom-cursor-follower" ref={followerRef} />
         </>
     );
 };

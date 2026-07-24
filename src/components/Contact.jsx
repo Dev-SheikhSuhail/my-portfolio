@@ -72,16 +72,16 @@ const Contact = () => {
                         <div className="mt-12">
                             <h4 className="text-slate-100 font-bold mb-4">Follow Me</h4>
                             <div className="flex gap-4">
-                                <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-[#6e5494]/10 flex items-center justify-center text-[#6e5494] social-link shadow-lg transition-all">
+                                <a href={portfolioData.personal.github} target="_blank" rel="noreferrer" aria-label="GitHub Profile" className="w-10 h-10 rounded-full bg-[#6e5494]/10 flex items-center justify-center text-[#6e5494] social-link shadow-lg transition-all">
                                     <FaGithub className="text-xl" />
                                 </a>
-                                <a href={portfolioData.personal.linkedin} target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-[#0077b5]/10 flex items-center justify-center text-[#0077b5] social-link shadow-lg transition-all">
+                                <a href={portfolioData.personal.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn Profile" className="w-10 h-10 rounded-full bg-[#0077b5]/10 flex items-center justify-center text-[#0077b5] social-link shadow-lg transition-all">
                                     <FaLinkedin className="text-xl" />
                                 </a>
-                                <a href={`https://wa.me/${portfolioData.personal.whatsapp?.replace(/[^0-9]/g, '')}`} target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-[#25d366]/10 flex items-center justify-center text-[#25d366] social-link shadow-lg transition-all">
+                                <a href={`https://wa.me/${portfolioData.personal.whatsapp?.replace(/[^0-9]/g, '')}`} target="_blank" rel="noreferrer" aria-label="WhatsApp Contact" className="w-10 h-10 rounded-full bg-[#25d366]/10 flex items-center justify-center text-[#25d366] social-link shadow-lg transition-all">
                                     <FaWhatsapp className="text-xl" />
                                 </a>
-                                <a href={portfolioData.personal.facebook} target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full bg-[#1877f2]/10 flex items-center justify-center text-[#1877f2] social-link shadow-lg transition-all">
+                                <a href={portfolioData.personal.facebook} target="_blank" rel="noreferrer" aria-label="Facebook Profile" className="w-10 h-10 rounded-full bg-[#1877f2]/10 flex items-center justify-center text-[#1877f2] social-link shadow-lg transition-all">
                                     <FaFacebook className="text-xl" />
                                 </a>
                             </div>

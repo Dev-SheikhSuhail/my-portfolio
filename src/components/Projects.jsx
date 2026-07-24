@@ -3,34 +3,6 @@ import { motion } from "framer-motion";
 import { portfolioData } from "../data/portfolio";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
-// Import assets
-import imgTathria from "../assets/Tathria_LMS.jpeg";
-import imgPoets from "../assets/Image 2026-02-15 at 3.46.44 PM.jpeg";
-import imgSwiggy from "../assets/Swiggy-Screenshot.png";
-import imgCrime from "../assets/crs.jpg";
-import imgGrocery from "../assets/GroceryBud.png";
-import imgLanding from "../assets/HealthyRest.png";
-import imgFoodStore from "../assets/fs_sc.jpg";
-import imgZeamcart from "../assets/zc_store.jpg";
-import imgStudent from "../assets/to-do-list.jpg";
-import imgTailor from "../assets/online_tailor.jpg";
-import imgErp from "../assets/erp_core.jpg";
-
-const getProjectImage = (projectName) => {
-  if (projectName.includes("Tathria Admin Panel")) return imgTathria;
-  if (projectName.includes("Poets of Paradise")) return imgPoets;
-  if (projectName.includes("KF Villa")) return imgSwiggy;
-  if (projectName.includes("Crime Reporting")) return imgCrime;
-  if (projectName.includes("Grocery Bud")) return imgGrocery;
-  if (projectName.includes("Landing Page")) return imgLanding;
-  if (projectName.includes("Food Store - Clone")) return imgFoodStore;
-  if (projectName.includes("Online Tailor Kashmir")) return imgTailor;
-  if (projectName.includes("ZeamCart - eCommerce Web App")) return imgZeamcart;
-  if (projectName.includes("Student To-Do List App")) return imgStudent;
-  if (projectName.includes("ERP - Core Software")) return imgErp;
-  return imgTathria; // Fallback
-};
-
 const Projects = () => {
   const projects = portfolioData.projects;
   const [closedTooltip, setClosedTooltip] = useState(null);
@@ -84,8 +56,9 @@ const Projects = () => {
               {/* Project Image */}
               <div className="h-48 bg-navy-700 relative overflow-hidden flex-shrink-0 rounded-t-xl">
                 <img
-                  src={getProjectImage(project.name)}
+                  src={project.image}
                   alt={project.name}
+                  loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70 group-hover:opacity-100"
                 />
                 {/* Overlay */}
@@ -96,6 +69,7 @@ const Projects = () => {
                     rel="noopener noreferrer"
                     className="p-3 bg-navy-800 rounded-full hover:text-accent-teal transition-colors border border-accent-teal"
                     title="View Demo"
+                    aria-label={`View demo for ${project.name}`}
                   >
                     <FaExternalLinkAlt />
                   </a>
@@ -105,6 +79,7 @@ const Projects = () => {
                     rel="noopener noreferrer"
                     className="p-3 bg-navy-800 rounded-full hover:text-accent-teal transition-colors border border-accent-teal"
                     title="View Code"
+                    aria-label={`View code for ${project.name}`}
                   >
                     <FaGithub />
                   </a>

@@ -29,7 +29,6 @@ const Hero = () => {
                         Building digital experiences that matter
                     </h2>
                     <p className="text-slate-300 text-lg mb-10 leading-relaxed font-display text-justify pr-12 ">
-                        {/* I'm a <span className="text-accent-teal">Software Engineer</span> specializing in building (and occasionally designing) exceptional digital experiences. Currently, I'm focused on building accessible, human-centered products at <span className="text-accent-teal">iDigitify</span>. */}
                         Results-driven <span className="text-accent-teal font-bold">Frontend Engineer</span> specializing in building responsive, user-friendly web applications. Enthusiastic about advancing skills in AI/ML.
                     </p>
 
