@@ -31,7 +31,7 @@ const Hero = () => {
           <h2 className='text-4xl sm:text-3xl md:text-[26px] font-display font-extrabold md:font-bold text-white md:text-slate-400 mb-6 leading-tight tracking-wide md:tracking-normal text-center md:text-left order-1 md:order-3'>
             Building digital experiences that matter
           </h2>
-          <p className='text-slate-300 text-lg mb-10 leading-relaxed font-display text-justify pr-12 order-4'>
+          <p className='text-slate-300 text-lg mb-10 leading-relaxed font-display text-left md:text-justify pr-12 order-4 hidden sm:block'>
             Results-driven{' '}
             <span className='text-accent-teal font-bold'>
               Frontend Engineer
@@ -39,8 +39,13 @@ const Hero = () => {
             specializing in building responsive, user-friendly web applications.
             Enthusiastic about advancing skills in AI/ML.
           </p>
-
-          <div className='flex gap-3 sm:gap-6 order-5 w-full'>
+          <p className='text-slate-300 text-lg mb-10 leading-relaxed font-display text-left md:text-justify pr-12 order-4 sm:hidden'>
+            <span className='text-accent-teal font-bold'>
+              Frontend Engineer
+            </span>{' '}
+            specialized in building responsive, user-friendly web applications.
+          </p>
+          <div className='flex gap-6 sm:gap-6 order-5 w-full'>
             <Link
               to='projects'
               smooth={true}
@@ -49,10 +54,10 @@ const Hero = () => {
               className='btn btn-primary flex-1 px-2 sm:px-10 text-sm sm:text-base whitespace-nowrap'
             >
               <span className='sm:hidden'>My Work</span>
-              <span className='hidden sm:inline'>Check out my work!</span>
+              <span className='hidden sm:inline'>Projects</span>
             </Link>
             <a
-              href='/Resume - 2025(FE).pdf'
+              href='https://drive.google.com/file/d/1Zve56HXyBdP2Eex2GogFVYYnoJO9IlSw/view?usp=sharing'
               target='_blank'
               rel='noopener noreferrer'
               className='btn btn-secondary flex-1 px-2 sm:px-10 text-sm sm:text-base whitespace-nowrap'

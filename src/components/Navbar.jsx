@@ -100,7 +100,6 @@ const Navbar = () => {
             </button>
           </div>
         </div>
-
       </nav>
 
       {/* Mobile Sidebar */}

@@ -56,7 +56,7 @@ export const portfolioData = {
       ],
     },
     {
-      company: 'iDigitify – CS Classes',
+      company: 'iDigitify – Classes',
       role: 'Frontend Development Trainer',
       duration: 'July 2024 – Present',
       location: 'Khrew, Pampore',

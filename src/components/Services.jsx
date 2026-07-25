@@ -50,13 +50,13 @@ const Services = () => {
       icon: <FaLaptopCode />,
     },
     {
-      title: 'Maintenance & Feature Enhancement',
+      title: 'Maintenance',
       description:
         'Provide continuous improvements, bug fixing, feature updates, and frontend maintenance to keep applications stable and up to date.',
       icon: <FaTools />,
     },
     {
-      title: 'Frontend Training & Mentoring',
+      title: 'Frontend Training',
       description:
         'Delivering structured web development training with hands-on projects and clear, practical feedback.',
       icon: <FaChalkboardTeacher />,
@@ -97,7 +97,7 @@ const Services = () => {
               <h4 className='text-lg font-bold text-slate-100 mb-4'>
                 {service.title}
               </h4>
-              <p className='text-slate-400 leading-relaxed text-justify text-sm'>
+              <p className='text-slate-400 leading-relaxed text-sm'>
                 {service.description}
               </p>
             </motion.div>
