@@ -1,203 +1,203 @@
-import imgTathria from "../assets/Tathria_LMS.jpeg";
-import imgPoets from "../assets/Image 2026-02-15 at 3.46.44 PM.jpeg";
-import imgSwiggy from "../assets/Swiggy-Screenshot.png";
-import imgCrime from "../assets/crs.jpg";
-import imgGrocery from "../assets/GroceryBud.png";
-import imgLanding from "../assets/HealthyRest.png";
-import imgFoodStore from "../assets/fs_sc.jpg";
-import imgZeamcart from "../assets/zc_store.jpg";
-import imgStudent from "../assets/to-do-list.jpg";
-import imgTailor from "../assets/online_tailor.jpg";
-import imgErp from "../assets/erp_core.jpg";
+import imgTathria from '../assets/Tathria_LMS.jpeg';
+import imgPoets from '../assets/Image 2026-02-15 at 3.46.44 PM.jpeg';
+import imgSwiggy from '../assets/Swiggy-Screenshot.png';
+import imgCrime from '../assets/crs.jpg';
+import imgGrocery from '../assets/GroceryBud.png';
+import imgLanding from '../assets/HealthyRest.png';
+import imgFoodStore from '../assets/fs_sc.jpg';
+import imgZeamcart from '../assets/zc_store.jpg';
+import imgStudent from '../assets/to-do-list.jpg';
+import imgTailor from '../assets/online_tailor.jpg';
+import imgErp from '../assets/erp_core.jpg';
 
 export const portfolioData = {
   personal: {
-    name: "Suhail Ahmad",
-    title: "Software Engineer (Frontend)",
-    email: "dev.sheikhsuhail@gmail.com",
-    phone: "+918493950819",
-    whatsapp: "+918493950819",
-    github: "https://github.com/Dev-SheikhSuhail",
-    linkedin: "https://www.linkedin.com/in/Suhail8493",
-    facebook: "https://facebook.com/",
-    location: "Pampore, Srinagar, J & K, India",
+    name: 'Suhail Ahmad',
+    title: 'Software Engineer (Frontend)',
+    email: 'dev.sheikhsuhail@gmail.com',
+    phone: '+918493950819',
+    whatsapp: '+918493950819',
+    github: 'https://github.com/Dev-SheikhSuhail',
+    linkedin: 'https://www.linkedin.com/in/Suhail8493',
+    facebook: 'https://facebook.com/',
+    location: 'Pampore, Srinagar, J & K, India',
   },
 
   about: {
     summary:
-      "Results-driven Frontend Engineer specializing in building responsive, user-friendly web applications. Enthusiastic about advancing skills in AI/ML to solve complex, data-driven problems and drive innovative solutions.",
+      'Results-driven Frontend Engineer specializing in building responsive, user-friendly web applications. Enthusiastic about advancing skills in AI/ML to solve complex, data-driven problems and drive innovative solutions.',
   },
 
   skills: {
-    base: ["HTML", "CSS", "JavaScript", "TypeScript"],
-    frameworks: ["ReactJS"],
-    stateManagement: ["React Query"],
-    styling: ["Bootstrap", "Tailwind CSS", "Chakra UI", "Mantine UI"],
-    database: ["MongoDB"],
-    tools: ["Git/GitHub"],
-    backend: ["Python"],
-    aiml: ["AI Tools"],
-    builder: ["WordPress"],
-    others: ["MS Office Suite", "Google Workspace", "Remote Support Tools"],
+    base: ['HTML', 'CSS', 'JavaScript', 'TypeScript'],
+    frameworks: ['ReactJS'],
+    stateManagement: ['React Query'],
+    styling: ['Bootstrap', 'Tailwind CSS', 'Chakra UI', 'Mantine UI'],
+    database: ['MongoDB'],
+    tools: ['Git/GitHub'],
+    backend: ['Python'],
+    aiml: ['AI Tools'],
+    builder: ['WordPress'],
+    others: ['MS Office Suite', 'Google Workspace', 'Remote Support Tools'],
   },
 
   experience: [
     {
-      company: "iDigitify – CS Classes",
-      role: "Frontend Development Trainer",
-      duration: "July 2024 – Present",
-      location: "Khrew, Pampore",
+      company: 'iDigitify',
+      role: 'Frontend Engineer',
+      duration: 'Sep 2023 – Present',
+      location: 'Pampore, J & K',
       responsibilities: [
-        "Design and deliver a structured curriculum that introduces programming fundamentals and modern frontend development practices.",
-        "Conduct engaging and interactive sessions on web development technologies, including HTML, CSS, and JavaScript, tailored for students.",
-        "Foster a hands-on learning environment through real-world project assignments and coding exercises to build students' practical skills.",
-        "Evaluate student progress and provide feedback to enhance their coding abilities and problem-solving skills.",
+        'Collaborate with the development team to design and implement user-friendly web applications and interfaces using HTML, CSS, JavaScript, and TypeScript.',
+        'Develop and maintain web applications using ReactJS, ensuring optimal performance and user experience across various devices.',
+        'Apply styling libraries such as Bootstrap, Tailwind CSS, and Chakra UI to create visually appealing and responsive designs.',
+        'Contributed to team discussions on functionality improvements, leading to enhanced client satisfaction.',
+        'Actively participate in team discussions, project planning, and ongoing training sessions to stay updated with the latest frontend technologies and best practices.',
       ],
     },
     {
-      company: "iDigitify",
-      role: "Frontend Engineer",
-      duration: "Sep 2023 – Oct 2024",
-      location: "Pampore, J & K",
+      company: 'iDigitify – CS Classes',
+      role: 'Frontend Development Trainer',
+      duration: 'July 2024 – Present',
+      location: 'Khrew, Pampore',
       responsibilities: [
-        "Collaborate with the development team to design and implement user-friendly web applications and interfaces using HTML, CSS, JavaScript, and TypeScript.",
-        "Develop and maintain web applications using ReactJS, ensuring optimal performance and user experience across various devices.",
-        "Apply styling libraries such as Bootstrap, Tailwind CSS, and Chakra UI to create visually appealing and responsive designs.",
-        "Contributed to team discussions on functionality improvements, leading to enhanced client satisfaction.",
-        "Actively participate in team discussions, project planning, and ongoing training sessions to stay updated with the latest frontend technologies and best practices.",
+        'Design and deliver a structured curriculum that introduces programming fundamentals and modern frontend development practices.',
+        'Conduct engaging and interactive sessions on web development technologies, including HTML, CSS, and JavaScript, tailored for students.',
+        "Foster a hands-on learning environment through real-world project assignments and coding exercises to build students' practical skills.",
+        'Evaluate student progress and provide feedback to enhance their coding abilities and problem-solving skills.',
       ],
     },
   ],
 
   projects: [
     {
-      name: "Tathria Admin Panel",
-      company: "iDigitify",
+      name: 'Tathria Admin Panel',
+      company: 'iDigitify',
       description:
-        "An Admin Panel for a Learning Management System(LMS), utilized ReactJS, TypeScript, and Chakra UI for building interactive and responsive components.",
-      technologies: ["ReactJS", "TypeScript", "Chakra UI"],
+        'An Admin Panel for a Learning Management System(LMS), utilized ReactJS, TypeScript, and Chakra UI for building interactive and responsive components.',
+      technologies: ['ReactJS', 'TypeScript', 'Chakra UI'],
       image: imgTathria,
-      link: "#",
-      githubLink: "#",
+      link: '#',
+      githubLink: '#',
     },
     {
-      name: "ERP - Core Software",
-      company: "iDigitify",
+      name: 'ERP - Core Software',
+      company: 'iDigitify',
       description:
-        "A scalable Enterprise Resource Planning (ERP) system built to streamline complex business operations. Engineered with a component-driven React architecture and strict type safety, the frontend seamlessly integrates with a robust .NET backend to process live REST API data and manage dynamic inventory modules.",
-      technologies: ["ReactJS", "TypeScript", "Mantine UI", "REST APIs"],
+        'A scalable Enterprise Resource Planning (ERP) system built to streamline complex business operations. Engineered with a component-driven React architecture and strict type safety, the frontend seamlessly integrates with a robust .NET backend to process live REST API data and manage dynamic inventory modules.',
+      technologies: ['ReactJS', 'TypeScript', 'Mantine UI', 'REST APIs'],
       image: imgErp,
-      link: "#",
-      githubLink: "https://github.com/wurkloophq/erp-core",
+      link: '#',
+      githubLink: 'https://github.com/wurkloophq/erp-core',
     },
     {
-      name: "KF Villa - Swiggy Clone",
-      company: "iDigitify",
+      name: 'KF Villa - Swiggy Clone',
+      company: 'iDigitify',
       description:
-        "A Swiggy-inspired food delivery app built with ReactJS & Tailwind CSS, featuring component-based architecture and API integration. It showcases real-world menu data with a user-friendly interface.",
-      technologies: ["ReactJS", "JavaScript", "Tailwind CSS"],
+        'A Swiggy-inspired food delivery app built with ReactJS & Tailwind CSS, featuring component-based architecture and API integration. It showcases real-world menu data with a user-friendly interface.',
+      technologies: ['ReactJS', 'JavaScript', 'Tailwind CSS'],
       image: imgSwiggy,
-      link: "#",
-      githubLink: "https://github.com/Dev-SheikhSuhail/swiggy-clone",
+      link: '#',
+      githubLink: 'https://github.com/Dev-SheikhSuhail/swiggy-clone',
     },
     {
-      name: "Online Tailor Kashmir",
-      company: "iDigitify",
+      name: 'Online Tailor Kashmir',
+      company: 'iDigitify',
       description:
-        "A custom tailoring website that makes ordering personalized Kashmiri Pherans and suits easy. Designed for a smooth user experience, it combines a traditional online store with a custom measurement submission system, complete with technical guides and illustrations so customers can confidently get the perfect fit from home.",
-      technologies: ["WordPress", "Elementor", "Custom CSS & PHP"],
+        'A custom tailoring website that makes ordering personalized Kashmiri Pherans and suits easy. Designed for a smooth user experience, it combines a traditional online store with a custom measurement submission system, complete with technical guides and illustrations so customers can confidently get the perfect fit from home.',
+      technologies: ['WordPress', 'Elementor', 'Custom CSS & PHP'],
       image: imgTailor,
-      link: "https://onlinetailorkmr.com/",
-      githubLink: "#",
+      link: 'https://onlinetailorkmr.com/',
+      githubLink: '#',
     },
     {
-      name: "Poets of Paradise",
-      company: "iDigitify",
+      name: 'Poets of Paradise',
+      company: 'iDigitify',
       description:
-        "A platform featuring poetry books by various authors, using ReactJS, TypeScript, Chakra UI, and NextJS.",
-      technologies: ["ReactJS", "TypeScript", "NextJS"],
+        'A platform featuring poetry books by various authors, using ReactJS, TypeScript, Chakra UI, and NextJS.',
+      technologies: ['ReactJS', 'TypeScript', 'NextJS'],
       image: imgPoets,
-      link: "#",
-      githubLink: "#",
+      link: '#',
+      githubLink: '#',
     },
     {
-      name: "ZeamCart - eCommerce Web App",
-      company: "iDigitify",
+      name: 'ZeamCart - eCommerce Web App',
+      company: 'iDigitify',
       description:
-        "A mobile-first eCommerce website engineered to deliver a seamless, native-app-like shopping experience. Designed with a focus on mobile usability, featuring an intuitive bottom navigation interface and Progressive Web App (PWA) capabilities for direct home screen installation and offline accessibility.",
-      technologies: ["WordPress", "Elementor", "WooCommerce"],
+        'A mobile-first eCommerce website engineered to deliver a seamless, native-app-like shopping experience. Designed with a focus on mobile usability, featuring an intuitive bottom navigation interface and Progressive Web App (PWA) capabilities for direct home screen installation and offline accessibility.',
+      technologies: ['WordPress', 'Elementor', 'WooCommerce'],
       image: imgZeamcart,
-      link: "https://lightcoral-snake-876998.hostingersite.com/?LSCWP_CTRL=before_optm&nocache=1767321298458",
-      githubLink: "#",
+      link: 'https://lightcoral-snake-876998.hostingersite.com/?LSCWP_CTRL=before_optm&nocache=1767321298458',
+      githubLink: '#',
     },
     {
-      name: "Student To-Do List App",
-      company: "iDigitify",
+      name: 'Student To-Do List App',
+      company: 'iDigitify',
       description:
-        "A responsive, interactive task management tool with filtering and local storage persistence.",
-      technologies: ["HTML", "CSS", "JavaScript"],
+        'A responsive, interactive task management tool with filtering and local storage persistence.',
+      technologies: ['HTML', 'CSS', 'JavaScript'],
       image: imgStudent,
-      link: "#",
-      githubLink: "#",
+      link: '#',
+      githubLink: '#',
     },
     {
-      name: "Online Crime Reporting System",
-      company: "iDigitify",
+      name: 'Online Crime Reporting System',
+      company: 'iDigitify',
       description:
-        "A comprehensive web-based application developed to address the inefficiencies in traditional crime reporting methods by harnessing the power of modern technologies. It has been developed to override the problems prevailing in the practicing manual system. The main aim for this project is to provide all crime management solutions which are easily accessible by everyone.",
-      technologies: ["HTML", "PHP", "JavaScript", "Bootstrap"],
+        'A comprehensive web-based application developed to address the inefficiencies in traditional crime reporting methods by harnessing the power of modern technologies. It has been developed to override the problems prevailing in the practicing manual system. The main aim for this project is to provide all crime management solutions which are easily accessible by everyone.',
+      technologies: ['HTML', 'PHP', 'JavaScript', 'Bootstrap'],
       image: imgCrime,
-      link: "#",
-      githubLink: "https://github.com/Dev-SheikhSuhail/CrimeReportingSystem",
+      link: '#',
+      githubLink: 'https://github.com/Dev-SheikhSuhail/CrimeReportingSystem',
     },
     {
-      name: "Grocery Bud",
-      company: "iDigitify",
-      description: "A tool to keep record of our daily grocery items",
-      technologies: ["HTML", "CSS", "JavaScript"],
+      name: 'Grocery Bud',
+      company: 'iDigitify',
+      description: 'A tool to keep record of our daily grocery items',
+      technologies: ['HTML', 'CSS', 'JavaScript'],
       image: imgGrocery,
-      link: "#",
-      githubLink: "https://github.com/Dev-SheikhSuhail/grocery-list",
+      link: '#',
+      githubLink: 'https://github.com/Dev-SheikhSuhail/grocery-list',
     },
     {
-      name: "Food Store - Clone",
-      company: "iDigitify",
+      name: 'Food Store - Clone',
+      company: 'iDigitify',
       description:
-        "A modern, fully responsive single-page restaurant and food delivery website. This project is a static front-end clone that showcases a clean interface, accessible design heavily optimized for both mobile and desktop screens. ",
-      technologies: ["HTML", "CSS"],
+        'A modern, fully responsive single-page restaurant and food delivery website. This project is a static front-end clone that showcases a clean interface, accessible design heavily optimized for both mobile and desktop screens. ',
+      technologies: ['HTML', 'CSS'],
       image: imgFoodStore,
-      link: "https://idigitify-fstore.netlify.app/",
-      githubLink: "",
+      link: 'https://idigitify-fstore.netlify.app/',
+      githubLink: '',
     },
     {
-      name: "Landing Page",
-      company: "iDigitify",
+      name: 'Landing Page',
+      company: 'iDigitify',
       description:
-        "A responsive static website for a fictional healthy restaurant, built using HTML and CSS during an internship. It includes sections like hero banner, services, menu, and newsletter, showcasing clean design, layout, and responsiveness without JavaScript.",
-      technologies: ["HTML", "CSS"],
+        'A responsive static website for a fictional healthy restaurant, built using HTML and CSS during an internship. It includes sections like hero banner, services, menu, and newsletter, showcasing clean design, layout, and responsiveness without JavaScript.',
+      technologies: ['HTML', 'CSS'],
       image: imgLanding,
-      link: "https://hl-restaurant.netlify.app/",
-      githubLink: "https://github.com/Dev-SheikhSuhail/healthy-restaurant",
+      link: 'https://hl-restaurant.netlify.app/',
+      githubLink: 'https://github.com/Dev-SheikhSuhail/healthy-restaurant',
     },
   ],
 
   education: [
     {
       institution:
-        "National Institute of Electronics & Information Technology (NIELIT)",
-      location: "Srinagar",
-      degree: "Masters of Computer Applications (MCA)",
-      duration: "Nov 2021 – Jan 2025",
-      grade: "CGPA: 6.5",
+        'National Institute of Electronics & Information Technology (NIELIT)',
+      location: 'Srinagar',
+      degree: 'Masters of Computer Applications (MCA)',
+      duration: 'Nov 2021 – Jan 2025',
+      grade: 'CGPA: 6.5',
     },
     {
-      institution: "University of Kashmir",
-      location: "Srinagar",
-      degree: "Bachelor of Computer Applications (BCA)",
-      duration: "May 2017 – Apr 2021",
-      grade: "CGPA: 7.56",
+      institution: 'University of Kashmir',
+      location: 'Srinagar',
+      degree: 'Bachelor of Computer Applications (BCA)',
+      duration: 'May 2017 – Apr 2021',
+      grade: 'CGPA: 7.56',
     },
   ],
 
-  languages: ["English", "Urdu", "Kashmiri"],
+  languages: ['English', 'Urdu', 'Kashmiri'],
 };

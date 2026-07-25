@@ -169,20 +169,20 @@ const About = () => {
                   </div>
                   <div className="space-y-4">
                     <div>
-                      <h4 className="text-lg sm:text-lg font-bold text-slate-100 mb-1 group-hover:text-accent-teal transition-colors whitespace-nowrap overflow-hidden text-ellipsis">
+                      <h4 className="text-lg sm:text-lg font-bold text-slate-100 mb-1 group-hover:text-accent-teal transition-colors sm:whitespace-nowrap sm:overflow-hidden sm:text-ellipsis">
                         {edu.degree}
                       </h4>
-                      <h5 className="text-slate-300 font-display text-sm font-medium whitespace-nowrap overflow-hidden text-ellipsis">
+                      <h5 className="text-slate-300 font-display text-sm font-medium sm:whitespace-nowrap sm:overflow-hidden sm:text-ellipsis">
                         {edu.institution}
                       </h5>
                     </div>
                     <div className="flex flex-wrap gap-4 text-sm font-display text-slate-400">
                       <div className="flex items-center gap-2">
-                        <FaMapMarkerAlt className="text-accent-teal" />
+                        <FaMapMarkerAlt className="text-accent-teal shrink-0" />
                         <span>{edu.location}</span>
                       </div>
                       <div className="flex items-center gap-2">
-                        <FaCalendarAlt className="text-accent-teal" />
+                        <FaCalendarAlt className="text-accent-teal shrink-0" />
                         <span>{edu.duration}</span>
                       </div>
                     </div>

@@ -47,10 +47,10 @@ const Experience = () => {
                     {exp.role}
                   </h4>
                   <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-6">
-                    <h5 className="text-slate-300 font-display text-sm tracking-wider mb-2 sm:mb-0 rounded-full border border-navy-700 px-3 py-1 bg-navy-900">
+                    <h5 className="w-[70%] sm:w-auto text-center sm:text-left text-slate-300 font-display text-sm tracking-wider mb-2 sm:mb-0 rounded-full border border-navy-700 px-3 py-1 bg-navy-900">
                       {exp.company}
                     </h5>
-                    <span className="inline-block px-3 py-1 bg-navy-900 text-slate-400 text-xs rounded-full border border-navy-700 font-display whitespace-nowrap">
+                    <span className="w-[70%] sm:w-auto text-center sm:text-left inline-block px-3 py-1 bg-navy-900 text-slate-400 text-xs rounded-full border border-navy-700 font-display whitespace-nowrap">
                       {exp.duration}
                     </span>
                   </div>
