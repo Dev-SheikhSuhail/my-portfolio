@@ -30,7 +30,7 @@ const Contact = () => {
   };
 
   return (
-    <section id='contact' className='pt-10 pb-4 bg-navy-900'>
+    <section id='contact' className='pt-10 pb-24 md:pb-4 bg-navy-900'>
       <div className='container-custom'>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -210,7 +210,7 @@ const Contact = () => {
           </motion.div>
         </div>
 
-        <footer className='mt-14 pt-4 border-t border-navy-700 text-center text-slate-500 font-display text-sm font-semibold'>
+        <footer className='mt-14 pt-6 pb-4 border-t border-navy-700 text-center text-slate-400 font-display text-sm font-semibold'>
           <p>
             &copy; {new Date().getFullYear()} Sheikh Suhail. All rights
             reserved.

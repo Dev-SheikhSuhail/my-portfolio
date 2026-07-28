@@ -4,7 +4,7 @@ import { portfolioData } from '../data/portfolio';
 
 const Experience = () => {
   return (
-    <section id='experience' className='py-20 bg-navy-900'>
+    <section id='experience' className='py-10 md:py-20 bg-navy-900'>
       <div className='container-custom'>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -42,7 +42,7 @@ const Experience = () => {
                 </div>
 
                 {/* Content Card */}
-                <div className='bg-navy-800/50 p-6 md:p-8 rounded-2xl border border-white/5 hover:border-accent-teal/30 transition-all duration-300 group'>
+                <div className='bg-navy-800/50 p-4 pr-0 md:p-8 rounded-2xl border border-white/5 hover:border-accent-teal/30 transition-all duration-300 group'>
                   <h4 className='text-2xl font-bold text-slate-100 mb-1 group-hover:text-accent-teal transition-colors'>
                     {exp.role}
                   </h4>
@@ -50,11 +50,11 @@ const Experience = () => {
                     <h5 className='w-[70%] sm:w-auto md:text-center sm:text-left text-slate-300 font-display text-sm tracking-wider mb-2 sm:mb-0 rounded-full border border-navy-700 px-3 py-1 bg-navy-900'>
                       {exp.company}
                     </h5>
-                    <span className='w-[70%] sm:w-auto text-center sm:text-left inline-block px-3 py-1 bg-navy-900 text-slate-400 text-xs rounded-full border border-navy-700 font-display whitespace-nowrap'>
+                    <span className='w-[70%] sm:w-auto sm:text-left inline-block px-3 py-1 bg-navy-900 text-slate-400 text-sm rounded-full border border-navy-700 font-display whitespace-nowrap'>
                       {exp.duration}
                     </span>
                   </div>
-                  <ul className='space-y-2 text-slate-400 leading-relaxed list-none'>
+                  <ul className='space-y-2 text-slate-300 leading-relaxed list-none text-xs md:text-base'>
                     {exp.responsibilities.map((resp, i) => (
                       <li key={i} className='flex gap-4'>
                         <span className='text-accent-teal mt-0.5 text-xl leading-none'>

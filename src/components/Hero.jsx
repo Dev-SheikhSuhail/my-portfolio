@@ -71,7 +71,7 @@ const Hero = () => {
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className='flex justify-center md:justify-end items-center order-1 md:order-2 pt-10 md:pt-0'
+          className='flex justify-center md:justify-end items-center order-1 md:order-2 pt-4 md:pt-0'
         >
           <div className='relative w-full max-w-[232px] md:max-w-[400px] aspect-square mx-auto md:mx-0'>
             <div className='relative z-10 w-full h-full bg-navy-800 rounded-full overflow-hidden shadow-2xl border-4 border-blue-300'>

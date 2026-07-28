@@ -64,7 +64,7 @@ const Services = () => {
   ];
 
   return (
-    <section id='services' className='pb-20 pt-10 bg-navy-900'>
+    <section id='services' className='pb-10 md:pb-20 pt-10 bg-navy-900'>
       <div className='container-custom'>
         <motion.div
           initial={{ opacity: 0, y: 20 }}

@@ -8,7 +8,7 @@ const Projects = () => {
   const [closedTooltip, setClosedTooltip] = useState(null);
 
   return (
-    <section id='projects' className='pb-20 pt-10 bg-navy-900'>
+    <section id='projects' className='pb-10 md:pb-20 pt-10 bg-navy-900'>
       <div className='container-custom'>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
