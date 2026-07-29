@@ -34,6 +34,7 @@ const Projects = () => {
               href='https://github.com/Dev-SheikhSuhail'
               target='_blank'
               rel='noreferrer'
+              aria-label="View all projects on Suhail Ahmad Sheikh's GitHub Profile (opens in new tab)"
               className='flex items-center gap-2 self-end text-white hover:text-accent-teal transition-colors font-display font-bold text-lg group/link'
             >
               View All{' '}

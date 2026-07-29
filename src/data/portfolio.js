@@ -21,6 +21,8 @@ export const portfolioData = {
     linkedin: 'https://www.linkedin.com/in/Suhail8493',
     facebook: 'https://facebook.com/',
     location: 'Pampore, Srinagar, J & K, India',
+    locationLink: 'https://maps.app.goo.gl/KNKufwtFkPbfbv4P8',
+    web3formsKey: '09f03311-4316-4aff-82f7-2a239a539f5d',
   },
 
   about: {

@@ -76,13 +76,10 @@ const About = () => {
             <h2 className='section-title justify-center md:justify-start text-center md:text-left'>
               About Me
             </h2>
-            <h3 className='text-2xl font-display font-bold text-slate-100 mb-12'>
+            <h3 className='text-2xl font-display font-bold text-slate-100 mb-8 md:mb-12'>
               Driven by curiosity, <br />
               <span className='text-accent-teal'>powered by code.</span>
             </h3>
-            {/* <p className="text-slate-400 leading-relaxed mb-6">
-                            {portfolioData.about.summary}
-                        </p> */}
             <p className='text-slate-400 leading-relaxed mb-2'>
               Dynamic and innovative Frontend Developer with hands-on experience
               in developing responsive, user-friendly web applications.
@@ -102,7 +99,7 @@ const About = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
-              className='mt-16'
+              className='mt-10 md:mt-16'
             >
               <Link
                 to='contact'

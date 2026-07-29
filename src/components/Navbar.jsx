@@ -52,6 +52,7 @@ const Navbar = () => {
             to='hero'
             smooth={true}
             duration={500}
+            aria-label='Home - Suhail Ahmad Sheikh'
             className='flex items-center gap-0.5 cursor-pointer group transition-all duration-500 hover:scale-105'
           >
             <Logo className='text-accent-teal group-hover:drop-shadow-[0_0_8px_rgba(34,197,94,0.3)] transition-all duration-500' />
@@ -84,6 +85,7 @@ const Navbar = () => {
               to='contact'
               smooth={true}
               duration={500}
+              aria-label="Navigate to contact section: Let's Talk"
               className='btn btn-primary px-7 py-2.5 text-sm font-display font-bold uppercase tracking-wider'
             >
               Let's Talk
@@ -95,7 +97,10 @@ const Navbar = () => {
             <button
               onClick={() => setIsOpen(!isOpen)}
               className='text-accent-teal p-2 cursor-pointer hover:bg-navy-800 rounded-full transition-colors'
-              aria-label='Toggle menu'
+              aria-label={
+                isOpen ? 'Close navigation menu' : 'Open navigation menu'
+              }
+              aria-expanded={isOpen}
             >
               {isOpen ? (
                 <HiX className='w-8 h-8' />

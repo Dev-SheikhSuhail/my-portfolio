@@ -15,6 +15,10 @@
   a, button, .cursor-pointer {
     cursor: pointer;
   }
+
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+    @apply outline-none ring-2 ring-accent-teal ring-offset-2 ring-offset-navy-900 transition-all;
+  }
 }
 
 @layer components {
@@ -23,7 +27,7 @@
   }
 
   .btn {
-    @apply inline-flex items-center justify-center px-10 py-4 rounded text-base font-bold transition-all duration-300 outline-none border-2;
+    @apply inline-flex items-center justify-center px-10 py-4 rounded text-base font-bold transition-all duration-300 outline-none border-2 active:scale-95 select-none;
   }
 
   .btn-primary, .btn-secondary {
@@ -59,7 +63,7 @@
   }
 
   .social-link {
-    @apply transition-all duration-300 grayscale-0 hover:grayscale cursor-pointer;
+    @apply transition-all duration-300 grayscale-0 hover:grayscale cursor-pointer hover:scale-110 active:scale-95;
   }
 
   .tech-card:hover .tech-icon {

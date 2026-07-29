@@ -25,10 +25,10 @@ const Hero = () => {
           <p className='text-slate-300 font-outfit font-bold mb-4 text-lg order-2 md:order-1'>
             Hi, I'm
           </p>
-          <h1 className='text-4xl sm:text-6xl lg:text-7xl font-display font-bold text-slate-100 mb-4 leading-tight tracking-wide order-3 md:order-2'>
+          <h1 className='text-4xl sm:text-5xl lg:text-7xl font-display font-bold text-slate-100 mb-4 leading-tight tracking-wide order-3 md:order-2'>
             {portfolioData.personal.name}
           </h1>
-          <h2 className='text-4xl sm:text-3xl md:text-[26px] font-display font-extrabold md:font-bold text-white md:text-slate-400 mb-6 leading-tight tracking-wide md:tracking-normal text-center md:text-left order-1 md:order-3'>
+          <h2 className='text-4xl sm:text-xl md:text-[26px] font-display font-extrabold md:font-bold text-white md:text-slate-400 mb-6 leading-tight tracking-wide md:tracking-normal text-center md:text-left order-1 md:order-3'>
             Building digital experiences that matter
           </h2>
           <p className='text-slate-300 text-lg mb-10 leading-relaxed font-display text-left md:text-justify pr-12 order-4 hidden sm:block'>
@@ -39,7 +39,7 @@ const Hero = () => {
             specializing in building responsive, user-friendly web applications.
             Enthusiastic about advancing skills in AI/ML.
           </p>
-          <p className='text-slate-300 text-lg mb-10 leading-relaxed font-display text-left md:text-justify pr-12 order-4 sm:hidden'>
+          <p className='text-slate-300 text-lg mb-10 leading-relaxed font-display text-left pr-12 order-4 sm:hidden'>
             <span className='text-accent-teal font-bold'>
               Frontend Engineer
             </span>{' '}
@@ -51,6 +51,7 @@ const Hero = () => {
               smooth={true}
               duration={500}
               offset={-80}
+              aria-label='View Projects section'
               className='btn btn-primary flex-1 px-2 sm:px-10 text-sm sm:text-base whitespace-nowrap'
             >
               <span className='sm:hidden'>My Work</span>
@@ -60,6 +61,7 @@ const Hero = () => {
               href='https://drive.google.com/file/d/1Zve56HXyBdP2Eex2GogFVYYnoJO9IlSw/view?usp=sharing'
               target='_blank'
               rel='noopener noreferrer'
+              aria-label="View or download Suhail Ahmad's resume (opens in new tab)"
               className='btn btn-secondary flex-1 px-2 sm:px-10 text-sm sm:text-base whitespace-nowrap'
             >
               My Resume

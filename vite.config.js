@@ -19,14 +19,16 @@ export default defineConfig({
         background_color: '#0a192f',
         icons: [
           {
-            src: 'vite.svg',
+            src: 'favicon.svg',
             sizes: '192x192',
-            type: 'image/svg+xml'
+            type: 'image/svg+xml',
+            purpose: 'any maskable'
           },
           {
-            src: 'vite.svg',
+            src: 'favicon.svg',
             sizes: '512x512',
-            type: 'image/svg+xml'
+            type: 'image/svg+xml',
+            purpose: 'any maskable'
           }
         ]
       }
