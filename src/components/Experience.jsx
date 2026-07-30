@@ -52,7 +52,7 @@ const Experience = () => {
                       {exp.company}
                     </span>
                     <span className='text-slate-400 mx-2.5 font-bold'>|</span>
-                    <span className='text-slate-300'>{exp.duration}</span>
+                    <span className='text-slate-200'>{exp.duration}</span>
                   </div>
 
                   {/* Desktop / Tablet View: Company left, Duration right */}

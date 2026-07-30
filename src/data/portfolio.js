@@ -19,7 +19,7 @@ export const portfolioData = {
     whatsapp: '+918493950819',
     github: 'https://github.com/Dev-SheikhSuhail',
     linkedin: 'https://www.linkedin.com/in/Suhail8493',
-    facebook: 'https://facebook.com/',
+    facebook: 'https://facebook.com/Suhail8493',
     location: 'Pampore, Srinagar, J & K, India',
     locationLink: 'https://maps.app.goo.gl/KNKufwtFkPbfbv4P8',
     web3formsKey: '09f03311-4316-4aff-82f7-2a239a539f5d',
@@ -140,7 +140,7 @@ export const portfolioData = {
       technologies: ['HTML', 'CSS', 'JavaScript'],
       image: imgStudent,
       link: '#',
-      githubLink: '#',
+      githubLink: 'https://github.com/Dev-SheikhSuhail/to-do-list-application',
     },
     {
       name: 'Online Crime Reporting System',
@@ -169,7 +169,7 @@ export const portfolioData = {
       technologies: ['HTML', 'CSS'],
       image: imgFoodStore,
       link: 'https://idigitify-fstore.netlify.app/',
-      githubLink: '',
+      githubLink: 'https://github.com/Dev-SheikhSuhail/food-store',
     },
     {
       name: 'Landing Page',

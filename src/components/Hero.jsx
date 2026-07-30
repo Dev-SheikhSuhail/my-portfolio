@@ -25,7 +25,7 @@ const Hero = () => {
           <p className='text-slate-300 font-outfit font-bold mb-4 text-lg order-2 md:order-1'>
             Hi, I'm
           </p>
-          <h1 className='text-4xl sm:text-5xl lg:text-7xl font-display font-bold text-slate-100 mb-4 leading-tight tracking-wide order-3 md:order-2'>
+          <h1 className='text-5xl sm:text-5xl lg:text-7xl font-display font-bold text-slate-100 mb-4 leading-tight tracking-wide order-3 md:order-2'>
             {portfolioData.personal.name}
           </h1>
           <h2 className='text-4xl sm:text-xl md:text-[26px] font-display font-extrabold md:font-bold text-white md:text-slate-400 mb-6 leading-tight tracking-wide md:tracking-normal text-center md:text-left order-1 md:order-3'>
