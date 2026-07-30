@@ -46,11 +46,21 @@ const Experience = () => {
                   <h4 className='text-2xl font-bold text-slate-100 mb-1 group-hover:text-accent-teal transition-colors'>
                     {exp.role}
                   </h4>
-                  <div className='flex flex-col sm:flex-row sm:items-center sm:justify-between mb-6'>
-                    <h5 className='w-[60%] sm:w-auto md:text-center sm:text-left text-slate-300 font-display text-sm tracking-wider mb-2 sm:mb-0 rounded-full border border-navy-700 px-3 py-1 bg-navy-900'>
+                  {/* Mobile View: Company | Duration horizontally */}
+                  <div className='flex sm:hidden items-center w-fit max-w-full bg-navy-900 border border-navy-700 rounded-full px-3.5 py-1.5 mb-5 text-xs text-slate-300 font-display whitespace-nowrap overflow-x-auto'>
+                    <span className='font-semibold text-slate-200'>
+                      {exp.company}
+                    </span>
+                    <span className='text-slate-400 mx-2.5 font-bold'>|</span>
+                    <span className='text-slate-300'>{exp.duration}</span>
+                  </div>
+
+                  {/* Desktop / Tablet View: Company left, Duration right */}
+                  <div className='hidden sm:flex items-center justify-between mb-6'>
+                    <h5 className='text-slate-300 font-display text-sm tracking-wider rounded-full border border-navy-700 px-3 py-1 bg-navy-900'>
                       {exp.company}
                     </h5>
-                    <span className='w-[60%] sm:w-auto sm:text-left inline-block px-3 py-1 bg-navy-900 text-slate-400 text-sm rounded-full border border-navy-700 font-display whitespace-nowrap'>
+                    <span className='inline-block px-3 py-1 bg-navy-900 text-slate-400 text-sm rounded-full border border-navy-700 font-display whitespace-nowrap'>
                       {exp.duration}
                     </span>
                   </div>

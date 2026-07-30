@@ -227,7 +227,10 @@ const Navbar = () => {
           to='hero'
           smooth={true}
           duration={500}
-          className='flex flex-col items-center gap-1 text-slate-400 active:text-accent-teal hover:text-accent-teal transition-colors'
+          spy={true}
+          offset={-80}
+          activeClass='!text-accent-teal font-bold scale-110'
+          className='flex flex-col items-center gap-1 text-slate-300 active:text-accent-teal hover:text-accent-teal transition-all duration-300'
         >
           <FaHome className='text-xl' />
           <span className='text-[10px] font-bold'>Home</span>
@@ -235,23 +238,28 @@ const Navbar = () => {
         {navItems
           .filter((item) => item.to !== 'services')
           .map((item) => (
-          <Link
-            key={item.to}
-            to={item.to}
-            smooth={true}
-            duration={500}
-            offset={-80}
-            className='flex flex-col items-center gap-1 text-slate-400 active:text-accent-teal hover:text-accent-teal transition-colors'
-          >
-            <span className='text-xl'>{item.icon}</span>
-            <span className='text-[10px] font-bold'>{item.name}</span>
-          </Link>
-        ))}
+            <Link
+              key={item.to}
+              to={item.to}
+              smooth={true}
+              duration={500}
+              offset={-80}
+              spy={true}
+              activeClass='!text-accent-teal font-bold scale-110'
+              className='flex flex-col items-center gap-1 text-slate-300 active:text-accent-teal hover:text-accent-teal transition-all duration-300'
+            >
+              <span className='text-xl'>{item.icon}</span>
+              <span className='text-[10px] font-bold'>{item.name}</span>
+            </Link>
+          ))}
         <Link
           to='contact'
           smooth={true}
           duration={500}
-          className='flex flex-col items-center gap-1 text-slate-400 active:text-accent-teal hover:text-accent-teal transition-colors'
+          spy={true}
+          offset={-80}
+          activeClass='!text-accent-teal font-bold scale-110'
+          className='flex flex-col items-center gap-1 text-slate-300 active:text-accent-teal hover:text-accent-teal transition-all duration-300'
         >
           <FaEnvelope className='text-xl' />
           <span className='text-[10px] font-bold'>Contact</span>

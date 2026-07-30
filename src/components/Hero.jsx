@@ -43,7 +43,7 @@ const Hero = () => {
             <span className='text-accent-teal font-bold'>
               Frontend Engineer
             </span>{' '}
-            specialized in building responsive, user-friendly web applications.
+            specializing in building responsive, user-friendly web applications.
           </p>
           <div className='flex gap-6 sm:gap-6 order-5 w-full'>
             <Link
