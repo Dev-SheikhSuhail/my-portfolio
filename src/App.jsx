@@ -1,6 +1,5 @@
 import React, { Suspense, lazy } from 'react';
 import { ThemeProvider } from './context/ThemeContext';
-import ParticleBackground from './components/ParticleBackground';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import AutoScroll from './components/AutoScroll';
