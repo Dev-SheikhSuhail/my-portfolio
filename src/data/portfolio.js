@@ -9,6 +9,7 @@ import imgZeamcart from '../assets/zc_store.jpg';
 import imgStudent from '../assets/to-do-list.jpg';
 import imgTailor from '../assets/online_tailor.jpg';
 import imgErp from '../assets/erp_core.jpg';
+import imgDeeniRahbar from '../assets/deeni-rahbar.jpg';
 
 export const portfolioData = {
   personal: {
@@ -73,6 +74,16 @@ export const portfolioData = {
 
   projects: [
     {
+      name: 'Deeni-Rahbar',
+      company: 'iDigitify',
+      description:
+        'Deeni Rahbar is a mobile-first Islamic utility app built with Expo and React Native. The goal is to grow the product gradually as a modular app, where each Islamic utility such as Qasr Prayer, Zakaat, Waraasat(Inheritance), etc. can be developed, tested, and maintained independently.',
+      technologies: ['React Native', 'TypeScript', 'Nativewind'],
+      image: imgDeeniRahbar,
+      link: '#',
+      githubLink: 'https://github.com/UmmarHamid/deeni-rahbar',
+    },
+    {
       name: 'Tathria Admin Panel',
       company: 'iDigitify',
       description:
@@ -80,7 +91,7 @@ export const portfolioData = {
       technologies: ['ReactJS', 'TypeScript', 'Chakra UI'],
       image: imgTathria,
       link: '#',
-      githubLink: '#',
+      githubLink: '',
     },
     {
       name: 'ERP - Core Software',

@@ -66,8 +66,17 @@ const Projects = () => {
                 <div className='absolute inset-0 bg-navy-900/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-4 backdrop-blur-sm'>
                   <a
                     href={project.link || '#'}
-                    target='_blank'
+                    target={
+                      !project.link || project.link === '#'
+                        ? '_self'
+                        : '_blank'
+                    }
                     rel='noopener noreferrer'
+                    onClick={(e) => {
+                      if (!project.link || project.link === '#') {
+                        e.preventDefault();
+                      }
+                    }}
                     className='p-3 bg-navy-800 rounded-full hover:text-accent-teal transition-colors border border-accent-teal'
                     title='View Demo'
                     aria-label={`View demo for ${project.name}`}
@@ -76,8 +85,20 @@ const Projects = () => {
                   </a>
                   <a
                     href={project.githubLink || '#'}
-                    target='_blank'
+                    target={
+                      !project.githubLink || project.githubLink === '#'
+                        ? '_self'
+                        : '_blank'
+                    }
                     rel='noopener noreferrer'
+                    onClick={(e) => {
+                      if (
+                        !project.githubLink ||
+                        project.githubLink === '#'
+                      ) {
+                        e.preventDefault();
+                      }
+                    }}
                     className='p-3 bg-navy-800 rounded-full hover:text-accent-teal transition-colors border border-accent-teal'
                     title='View Code'
                     aria-label={`View code for ${project.name}`}
