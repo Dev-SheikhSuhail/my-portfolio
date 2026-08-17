@@ -33,11 +33,17 @@ export const portfolioData = {
 
   skills: {
     base: ['HTML', 'CSS', 'JavaScript', 'TypeScript'],
-    frameworks: ['ReactJS'],
+    frameworks: ['ReactJS', 'React Native'],
     stateManagement: ['React Query'],
-    styling: ['Bootstrap', 'Tailwind CSS', 'Chakra UI', 'Mantine UI'],
+    styling: [
+      'Bootstrap',
+      'Tailwind CSS',
+      'Chakra UI',
+      'Mantine UI',
+      'NativeWind',
+    ],
     database: ['MongoDB'],
-    tools: ['Git/GitHub'],
+    tools: ['Git/GitHub', 'Linear', 'Slack'],
     backend: ['Python'],
     aiml: ['AI Tools'],
     builder: ['WordPress'],
@@ -91,7 +97,7 @@ export const portfolioData = {
       technologies: ['ReactJS', 'TypeScript', 'Chakra UI'],
       image: imgTathria,
       link: '#',
-      githubLink: '',
+      githubLink: 'https://github.com/tathria/tathria-admin',
     },
     {
       name: 'ERP - Core Software',
@@ -200,7 +206,7 @@ export const portfolioData = {
         'National Institute of Electronics & Information Technology (NIELIT)',
       location: 'Srinagar',
       degree: 'Masters of Computer Applications (MCA)',
-      duration: 'Nov 2021 – Jan 2025',
+      duration: 'Nov 2021 – Sep 2024',
       grade: 'CGPA: 6.5',
     },
     {

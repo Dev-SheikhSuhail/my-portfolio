@@ -16,6 +16,10 @@ import {
   FaGraduationCap,
   FaCalendarAlt,
   FaMapMarkerAlt,
+  FaSlack,
+  FaMicrosoft,
+  FaGoogle,
+  FaHeadset,
 } from 'react-icons/fa';
 import {
   SiTypescript,
@@ -26,6 +30,7 @@ import {
   SiPostgresql,
   SiNextdotjs,
   SiReactquery,
+  SiLinear,
 } from 'react-icons/si';
 import { GiArtificialIntelligence } from 'react-icons/gi';
 
@@ -47,6 +52,13 @@ const About = () => {
     Python: <FaPython className='text-blue-400' />,
     WordPress: <FaWordpress className='text-blue-600' />,
     'AI Tools': <GiArtificialIntelligence className='text-yellow-400' />,
+    'React Native': <FaReact className='text-cyan-400' />,
+    NativeWind: <SiTailwindcss className='text-cyan-400' />,
+    Linear: <SiLinear className='text-indigo-400' />,
+    Slack: <FaSlack className='text-red-400' />,
+    'MS Office Suite': <FaMicrosoft className='text-blue-500' />,
+    'Google Workspace': <FaGoogle className='text-yellow-500' />,
+    'Remote Support Tools': <FaHeadset className='text-green-400' />,
   };
 
   const allSkills = [

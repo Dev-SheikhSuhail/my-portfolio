@@ -58,7 +58,7 @@ const Hero = () => {
               <span className='hidden sm:inline'>Projects</span>
             </Link>
             <a
-              href='https://drive.google.com/file/d/1Zve56HXyBdP2Eex2GogFVYYnoJO9IlSw/view?usp=sharing'
+              href='https://drive.google.com/file/d/1JrnhgaB68QhQFLwVA7MgIjrAm-OzPOsn/view?usp=sharing'
               target='_blank'
               rel='noopener noreferrer'
               aria-label="View or download Suhail Ahmad's resume (opens in new tab)"
