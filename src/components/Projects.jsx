@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { portfolioData } from '../data/portfolio';
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
@@ -67,9 +67,7 @@ const Projects = () => {
                   <a
                     href={project.link || '#'}
                     target={
-                      !project.link || project.link === '#'
-                        ? '_self'
-                        : '_blank'
+                      !project.link || project.link === '#' ? '_self' : '_blank'
                     }
                     rel='noopener noreferrer'
                     onClick={(e) => {
@@ -92,10 +90,7 @@ const Projects = () => {
                     }
                     rel='noopener noreferrer'
                     onClick={(e) => {
-                      if (
-                        !project.githubLink ||
-                        project.githubLink === '#'
-                      ) {
+                      if (!project.githubLink || project.githubLink === '#') {
                         e.preventDefault();
                       }
                     }}

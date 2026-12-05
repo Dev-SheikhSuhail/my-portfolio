@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { FaPlay, FaPause, FaTimes } from 'react-icons/fa';
 
 const AutoScroll = () => {

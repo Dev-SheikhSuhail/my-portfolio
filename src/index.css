@@ -16,20 +16,38 @@
     overflow-x: hidden;
     cursor: default;
   }
-  
-  h1, h2, h3, h4, h5, h6, p, span, div {
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  span,
+  div {
     cursor: default;
   }
 
-  h1, h2, h3, h4, h5, h6 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
     @apply font-display font-bold text-slate-100;
   }
 
-  a, button, .cursor-pointer, [role="button"], label {
+  a,
+  button,
+  .cursor-pointer,
+  [role='button'],
+  label {
     cursor: pointer;
   }
 
-  input, textarea {
+  input,
+  textarea {
     -webkit-user-select: text;
     -moz-user-select: text;
     -ms-user-select: text;
@@ -37,11 +55,15 @@
     cursor: text;
   }
 
-  img, svg {
+  img,
+  svg {
     -webkit-user-drag: none;
   }
 
-  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
     @apply outline-none ring-2 ring-accent-teal ring-offset-2 ring-offset-navy-900 transition-all;
   }
 }
@@ -55,7 +77,8 @@
     @apply inline-flex items-center justify-center px-10 py-4 rounded text-base font-bold transition-all duration-300 outline-none border-2 active:scale-95 select-none;
   }
 
-  .btn-primary, .btn-secondary {
+  .btn-primary,
+  .btn-secondary {
     @apply bg-accent-teal text-navy-900 border-accent-teal hover:bg-transparent hover:text-accent-teal;
   }
 
@@ -83,7 +106,8 @@
     @apply content-[''] absolute bottom-[-4px] left-0 w-0 h-[2px] bg-white transition-all duration-300;
   }
 
-  .nav-link:hover::after, .nav-link.active::after {
+  .nav-link:hover::after,
+  .nav-link.active::after {
     @apply w-full;
   }
 
@@ -116,4 +140,3 @@
 ::-webkit-scrollbar-thumb:hover {
   @apply bg-slate-600;
 }
-

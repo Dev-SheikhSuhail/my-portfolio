@@ -10,6 +10,7 @@ import imgStudent from '../assets/to-do-list.jpg';
 import imgTailor from '../assets/online_tailor.jpg';
 import imgErp from '../assets/erp_core.jpg';
 import imgDeeniRahbar from '../assets/deeni-rahbar.jpg';
+import imgCleaningCare from '../assets/cleaning-care.png';
 
 export const portfolioData = {
   personal: {
@@ -33,7 +34,7 @@ export const portfolioData = {
 
   skills: {
     base: ['HTML', 'CSS', 'JavaScript', 'TypeScript'],
-    frameworks: ['ReactJS', 'React Native'],
+    frameworks: ['ReactJS', 'React Native', 'Next.js'],
     stateManagement: ['React Query'],
     styling: [
       'Bootstrap',
@@ -55,7 +56,7 @@ export const portfolioData = {
       company: 'iDigitify',
       role: 'Frontend Engineer',
       duration: 'Sep 2023 – Present',
-      location: 'Pampore, J & K',
+      location: 'Remote',
       responsibilities: [
         'Collaborate with the development team to design and implement user-friendly web applications and interfaces using HTML, CSS, JavaScript, and TypeScript.',
         'Develop and maintain web applications using ReactJS, ensuring optimal performance and user experience across various devices.',
@@ -79,6 +80,16 @@ export const portfolioData = {
   ],
 
   projects: [
+    {
+      name: 'Cleaning Care - B2B Web Platform',
+      company: 'iDigitify',
+      description:
+        'An official B2B web platform for Cleaning Care Trading Co., a Riyadh-based wholesale distributor of industrial cleaning, hygiene, safety, and facility supplies, serving businesses across Saudi Arabia.',
+      technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
+      image: imgCleaningCare,
+      link: 'https://cleaningcaretradingco.com/',
+      githubLink: 'https://github.com/UmmarHamid/cleaning-care-ksa',
+    },
     {
       name: 'Deeni-Rahbar',
       company: 'iDigitify',
@@ -207,7 +218,7 @@ export const portfolioData = {
       location: 'Srinagar',
       degree: 'Masters of Computer Applications (MCA)',
       duration: 'Nov 2021 – Sep 2024',
-      grade: 'CGPA: 6.5',
+      grade: 'CGPA: 6.0',
     },
     {
       institution: 'University of Kashmir',

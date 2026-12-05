@@ -1,4 +1,3 @@
-import React from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-scroll';
 import { portfolioData } from '../data/portfolio';
@@ -7,10 +6,8 @@ import {
   FaCss3Alt,
   FaJs,
   FaReact,
-  FaNodeJs,
   FaPython,
   FaGitAlt,
-  FaDatabase,
   FaBootstrap,
   FaWordpress,
   FaGraduationCap,
@@ -27,10 +24,9 @@ import {
   SiChakraui,
   SiMantine,
   SiMongodb,
-  SiPostgresql,
-  SiNextdotjs,
   SiReactquery,
   SiLinear,
+  SiNextdotjs,
 } from 'react-icons/si';
 import { GiArtificialIntelligence } from 'react-icons/gi';
 
@@ -42,6 +38,7 @@ const About = () => {
     JavaScript: <FaJs className='text-yellow-400' />,
     TypeScript: <SiTypescript className='text-blue-600' />,
     ReactJS: <FaReact className='text-cyan-400' />,
+    'Next.js': <SiNextdotjs className='text-gray-400' />,
     Bootstrap: <FaBootstrap className='text-purple-600' />,
     'Tailwind CSS': <SiTailwindcss className='text-cyan-400' />,
     'Chakra UI': <SiChakraui className='text-teal-500' />,

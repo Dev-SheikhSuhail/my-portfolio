@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { portfolioData } from '../data/portfolio';
 import {
@@ -7,7 +7,6 @@ import {
   FaMapMarkerAlt,
   FaGithub,
   FaLinkedin,
-  FaTwitter,
   FaWhatsapp,
   FaFacebook,
   FaCheckCircle,
@@ -70,7 +69,7 @@ const Contact = () => {
             'Something went wrong. Please try again or email me directly.',
         );
       }
-    } catch (error) {
+    } catch {
       setStatus('error');
       setErrorMessage(
         'Failed to send message. Please check your network connection or email directly.',
